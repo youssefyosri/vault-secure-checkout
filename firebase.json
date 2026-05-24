@@ -1,0 +1,52 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "vault-e6960",
+          "appId": "1:790713540835:android:4c2a4414104903d50fe5d6",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "boilerplate-mvp-dev",
+          "configurations": {
+            "android": "1:608689738501:android:b0ef7f5d8908e8f3f45d6c",
+            "ios": "1:608689738501:ios:e671dc53151399d7f45d6c"
+          }
+        },
+        "lib/core/firebase/firebase_options_dev.dart": {
+          "projectId": "boilerplate-mvp-dev",
+          "configurations": {
+            "android": "1:608689738501:android:b0ef7f5d8908e8f3f45d6c",
+            "ios": "1:608689738501:ios:e671dc53151399d7f45d6c"
+          }
+        },
+        "lib/core/firebase/firebase_options_prod.dart": {
+          "projectId": "vault-e6960",
+          "configurations": {
+            "android": "1:790713540835:android:4c2a4414104903d50fe5d6",
+            "ios": "1:790713540835:ios:e08301d1f718b8160fe5d6",
+            "web": "1:790713540835:web:b13a97aa23abc80c0fe5d6"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": []
+    }
+  ]
+}

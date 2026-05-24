@@ -1,0 +1,9 @@
+{
+  "@@locale": "en",
+  "appTitle": "MVP Boilerplate",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "loginButton": "Sign In",
+  "welcomeMessage": "Welcome back!"
+}
